@@ -24,11 +24,11 @@ While using my personal 3d printer I encountered some of the problems that enclo
 
 # Gallery
 
-<div style="display: flex; gap: 10px;">
-  <img src="Images/CAD.png" width="32%" height="200" style="object-fit: cover;" alt="CAD Design">
-  <img src="Images/Show1.jpg" width="32%" height="200" style="object-fit: cover;" alt="Showcase 1">
-  <img src="Images/Show2.jpg" width="32%" height="200" style="object-fit: cover;" alt="Showcase 2">
-</div>
+<p align="center">
+  <img src="Images/CAD.png" width="32%" alt="CAD.png">
+  <img src="Images/Show1.jpg" width="32%" alt="Show1.jpg">
+  <img src="Images/Show2.jpg" width="32%" alt="Show2.jpg">
+</p>
 
 # BOM
 
