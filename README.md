@@ -2,7 +2,7 @@
 
 # Description
 
-3d printer enclosure based arround Ikea LACK table with air ventilation system and window to the outside. It is made to be budget friendly and somewhat easy to assemble without any professional equipment.
+3d printer enclosure based arround Ikea LACK table with air ventilation system and window to the inside. It is made to be budget friendly and somewhat easy to assemble without any professional equipment.
 
 # Why
 
