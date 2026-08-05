@@ -24,10 +24,10 @@ While using my personal 3d printer I encountered some of the problems that enclo
 
 # Gallery
 
-<div style="display: flex; gap: 1%; justify-content: center;">
-  <img src="Images/CAD.png" width="32%" alt="CAD.png">
-  <img src="Images/Show1.jpg" width="32%" alt="Show1.jpg">
-  <img src="Images/Show2.jpg" width="32%" alt="Show2.jpg">
+<div style="display: flex; gap: 10px;">
+  <img src="Images/CAD.png" width="32%" style="aspect-ratio: 4/3; object-fit: cover; border-radius: 6px;" alt="CAD Design">
+  <img src="Images/Show1.jpg" width="32%" style="aspect-ratio: 4/3; object-fit: cover; border-radius: 6px;" alt="Showcase 1">
+  <img src="Images/Show2.jpg" width="32%" style="aspect-ratio: 4/3; object-fit: cover; border-radius: 6px;" alt="Showcase 2">
 </div>
 
 # BOM
@@ -52,11 +52,11 @@ While using my personal 3d printer I encountered some of the problems that enclo
 
 7. Insert panels into their appropriate spots. For door panel you will have to to mark holes, where hinge mounting holes are and drill them. After that you can insert smaller 16mm M4 scrwew and tighten them with nuts. All other panels are just fitted into mounting corner gaps and left in there.
 
-1. Screw Latches to the top corners and table legs. There will be 4 screws per corner: 2 into the corner and 2 into the leg. Use longer wood screws.
+8. Screw Latches to the top corners and table legs. There will be 4 screws per corner: 2 into the corner and 2 into the leg. Use longer wood screws.
 <img src="Images/Corner.png" width="70%" alt="Corners.png">
 
-1. Add sealant to the edges of panels and everywhere where it might look like gap. You dont need to seal door panel. 
+9. Add sealant to the edges of panels and everywhere where it might look like gap. You dont need to seal door panel. 
 
-1. Mount door handle and hold for magnet by drilling two holes into leg and one hole into panel. You can use plastic parts as hole guides. Use shorted wood screws for this.
+10. Mount door handle and hold for magnet by drilling two holes into leg and one hole into panel. You can use plastic parts as hole guides. Use shorted wood screws for this.
 
-1. Mount fan duck with fan. Fan and duck are on opposite sidees. Just pass M4 40mm screws via duct, holes in panel and fan holes and tighten them with M4 screws.
+11. Mount fan duck with fan. Fan and duck are on opposite sidees. Just pass M4 40mm screws via duct, holes in panel and fan holes and tighten them with M4 screws.
