@@ -57,6 +57,6 @@ While using my personal 3d printer I encountered some of the problems that enclo
 
 9. Add sealant to the edges of panels and everywhere where it might look like gap. You dont need to seal door panel. 
 
-10. Mount door handle and hold for magnet by drilling two holes into leg and one hole into panel. You can use plastic parts as hole guides. Use shorted wood screws for this.
+10. Mount door handle and hold for magnet by drilling two holes into leg and one hole into panel. You can use plastic parts as hole guides. Use shorted wood screws for this. After that just glue in magnets into their holes with some super glue.
 
 11. Mount fan duck with fan. Fan and duck are on opposite sidees. Just pass M4 40mm screws via duct, holes in panel and fan holes and tighten them with M4 screws.
