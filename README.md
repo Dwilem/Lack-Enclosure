@@ -30,6 +30,10 @@ While using my personal 3d printer I encountered some of the problems that enclo
   <img src="Images/Show2.jpg" width="32%" alt="Show2.jpg">
 </p>
 
+# Showcase
+Click thumbnail to see video.
+[![Watch the video](https://img.youtube.com/vi/bhMtMkUCleY/maxresdefault.jpg)](https://www.youtube.com/watch?v=bhMtMkUCleY)
+
 # BOM
 
 ![BOM.png](Images/BOM.png)
