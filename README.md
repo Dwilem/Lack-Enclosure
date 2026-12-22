@@ -34,9 +34,29 @@ While using my personal 3d printer I encountered some of the problems that enclo
 Click thumbnail to see video.
 [![Watch the video](https://img.youtube.com/vi/bhMtMkUCleY/maxresdefault.jpg)](https://www.youtube.com/watch?v=bhMtMkUCleY)
 
-# BOM
+## Bill of Materials (BOM)
 
-![BOM.png](Images/BOM.png)
+Estimated total: **€52.79** across **15** total units (**14** line items). Prices reflect local/retail quotes at the time of sourcing and may vary with shipping, packs, or regional availability.
+
+| # | Component | Qty | Unit Cost | Total | Source |
+| :-: | :--- | :-: | :-: | :-: | :--- |
+| 1 | IKEA Lack Side Table (Dark Brown) | 1 | €9.99 | €9.99 | [IKEA LT](https://www.ikea.com/lt/lt/p/lack-staliukas-tamsiai-ruda-80104268/#content) |
+| 2 | High-Temperature Silicone Sealant (Briko 1200°C, 300 ml, Black) | 1 | €3.19 | €3.19 | [Senukai](https://www.senukai.lt/p/hermetikas-briko-1200-c-300-ml-juoda-sp/b934) |
+| 3 | HDF Back Panel (142 × 68.6 × 0.3 cm, Beige) | 1 | €5.39 | €5.39 | [Senukai](https://www.senukai.lt/p/plokste-pfleiderer-142-cm-x-68-6-cm-x-0-3-cm-smelio-sp/e7hw) |
+| 4 | Wood Screws (Pack, Galvanized White) | 2 | €0.33 | €0.66 | [Senukai](https://www.senukai.lt/p/medsraigtis-forte-tools-cinkuota-balta/hh4v) |
+| 5 | Glass Sheet (50 × 50 × 0.4 cm) | 1 | €5.49 | €5.49 | [Senukai](https://www.senukai.lt/p/lakstas-50-cm-x-50-cm-x-0-4-cm/g29q) |
+| 6 | Flexible Aluminum Ducting (Ø 80 mm × 1.5 m) | 1 | €2.29 | €2.29 | [Senukai](https://www.senukai.lt/p/lankstusis-ortakis-haushalt-aliuminis-1-5-m-x-80-mm/oii6) |
+| 7 | 24V DC Axial Cooling Fan (80 × 80 × 25 mm, 1.8 W, Sunon) | 1 | €4.63 | €4.63 | [Lemona](https://www.lemona.lt/ventiliatorius-80x80x25mm-24vdc-1-8w-69-6m-h-33dba-su-iv-sunon-rohs.html) |
+| 8 | Neodymium Magnets Set | 1 | €5.81 | €5.81 | [AliExpress](https://www.aliexpress.com/item/1005010044214698.html) |
+| 9 | M4 Hex Nuts (Pack of 50, DIN 934) | 1 | €0.99 | €0.99 | [Senukai](https://www.senukai.lt/p/verzle-haushalt-din934-m4-mm-pilka-50-vnt/bmwy) |
+| 10 | M4 Pan Head Machine Screws (16 mm, Pack of 60, DIN 7985) | 1 | €1.99 | €1.99 | [Senukai](https://www.senukai.lt/p/varztas-din-7985-haushalt-4-mm-x-16-mm-60-vnt/ln0t) |
+| 11 | M4 Countersunk Machine Screws (40 mm, Pack of 30, DIN 965) | 1 | €1.49 | €1.49 | [Senukai](https://www.senukai.lt/p/varztas-din-965-haushalt-4-mm-x-40-mm-30-vnt/kv5n) |
+| 12 | Instant Super Glue (3 g Tube) | 1 | €0.29 | €0.29 | [Senukai](https://www.senukai.lt/p/klijai-momentiniai-ravus-super-strong-triple-0-003-kg/4db4) |
+| 13 | PETG 3D Printer Filament (1.75 mm, 1 kg Roll) | 1 | €9.99 | €9.99 | [SUNLU](https://store.sunlu.com/products/over-6kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg-roll) |
+| 14 | Universal Wood Screws (4 × 25 mm, Pack of 50, White) | 1 | €0.59 | €0.59 | [Senukai](https://www.senukai.lt/p/medsraigtis-universalieji-haushalt-4-x-25-mm-balta-sp-50-vnt/a9to) |
+| | **Total** | **15** | | **€52.79** | |
+
+
 
 # Assembly
 
